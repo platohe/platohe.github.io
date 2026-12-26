@@ -28,6 +28,7 @@ library-level dependencies.
 | `@huggingface/transformers` | Apache-2.0 | On-device transformers inference. |
 | `@tensorflow/tfjs` (+ `-backend-webgl`) | Apache-2.0 | Neural-network runtime (AI pipelines, face-api). |
 | `onnxruntime-web` | MIT (runtime) · model weights vary | ONNX inference (OCR, vision). Model files are separate artifacts with their own licenses. |
+| `tesseract.js` (+ `tesseract.js-core`) | Apache-2.0 | Local OCR runtime (engine-pack path). No worker, core or language data is bundled; the user's pack supplies those files. |
 | `canvas` | MIT | Node-side canvas (build/test only; not bundled into the browser). |
 | `vite-plugin-pwa` | MIT | PWA manifest/service-worker generation at build time. |
 | `wasm-vips` | MIT (runtime) · **libvips LGPL-3.0 · libraw / other vendored codecs vary** | The RAW path's license exposure — see below. |

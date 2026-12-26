@@ -1,0 +1,1 @@
+import{u as s}from"./chunk-OANWZUZO-MGWmv0Az.js";s();var u=async(e,r)=>({bundlePath:new URL(""+new URL("uuid-ossp.tar-DIBskefk.gz",import.meta.url).href,import.meta.url)}),o={name:"uuid-ossp",setup:u};export{o as uuid_ossp};

@@ -1,0 +1,1 @@
+import{u as r}from"./chunk-OANWZUZO-MGWmv0Az.js";r();var t=async(e,o)=>({bundlePath:new URL(""+new URL("hstore.tar-D39k-ufj.gz",import.meta.url).href,import.meta.url)}),m={name:"hstore",setup:t};export{m as hstore};

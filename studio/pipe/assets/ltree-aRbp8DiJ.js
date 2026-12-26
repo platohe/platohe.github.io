@@ -1,0 +1,1 @@
+import{u as e}from"./chunk-OANWZUZO-MGWmv0Az.js";e();var t=async(r,a)=>({bundlePath:new URL(""+new URL("ltree.tar-Ctl159Ru.gz",import.meta.url).href,import.meta.url)}),m={name:"ltree",setup:t};export{m as ltree};

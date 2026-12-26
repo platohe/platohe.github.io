@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What stays on your device, and the two things that do not.">
+<title>Privacy Notes</title>
+<style>:root { color-scheme: light dark; --bg: #ffffff; --fg: #1b1f27; --muted: #5b6270; --line: #d9dde5; --surface: #f4f6fa; --accent: #2210d8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #12141a; --fg: #e8eaf0; --muted: #a3a9b8; --line: #2c313c; --surface: #1a1d26; --accent: #8f86ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.doc-shell { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+.doc-nav { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding-bottom: 16px; margin-bottom: 28px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.doc-nav a { color: var(--accent); text-decoration: none; }
+.doc-nav a:hover, .doc-nav a:focus-visible { text-decoration: underline; }
+.doc-brand { font-weight: 700; color: var(--fg); margin-right: auto; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+.doc-desc { color: var(--muted); margin: 0 0 28px; }
+h2 { font-size: 19px; margin: 28px 0 10px; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+.doc-action { display: inline-block; margin-top: 28px; padding: 10px 18px; border-radius: 8px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+.doc-action:hover, .doc-action:focus-visible { filter: brightness(1.08); }</style>
+</head>
+<body>
+<main class="doc-shell" data-pagefind-body>
+<nav class="doc-nav" data-pagefind-ignore>
+<span class="doc-brand">STUDIO Suite</span>
+<a href="../../">Portal home</a>
+<a href="../../privacy">Open the privacy notes in STUDIO Suite</a>
+</nav>
+<h1>Privacy Notes</h1>
+<p class="doc-desc">What stays on your device, and the two things that do not.</p>
+<section><h2>Overview</h2><p>STUDIO Suite is a local-first, browser-native platform. Your documents, images, audio, and projects are processed inside your browser and are never uploaded. There are no accounts, no analytics, and no tracking.</p></section>
+<section><h2>What stays on your device</h2><ul><li>Every file you open is read and edited in browser memory. Nothing is transmitted to a server.</li><li>Each studio stores its projects in IndexedDB, the Origin Private File System, or the file you pick through the File System Access API.</li><li>The portal stores two preferences in localStorage: your light/dark theme choice under the suite-wide studio:theme key (shared with the studios on this origin) and the studios you pinned to Quick Access. Both are removable by clearing site data.</li></ul></section>
+<section><h2>Network requests</h2><p>The portal itself is static HTML, CSS, and JavaScript served from this site. Two things do reach the network:</p><ul><li>Web fonts. Typefaces are loaded from Google Fonts, which receives your IP address and user agent as part of serving the font files. No cookie or account is involved. Once the fonts are cached, they are served locally.</li><li>Optional peer sync. Sync Studio moves files over WebRTC directly between the devices you pair. Data goes device-to-device; the signaling step only exchanges connection details.</li></ul></section>
+<section><h2>No telemetry</h2><p>There is no analytics script, no error reporting beacon, no advertising pixel, and no third-party script beyond the font stylesheet.</p></section>
+<section><h2>Data you can delete</h2><p>Because everything is local, you are always in control: clear the site’s storage in your browser settings, or delete the files you exported. There is no server-side copy to request or wait on.</p></section>
+<section><h2>Storage &amp; offline data</h2><p>Check how much space this site uses, ask the browser to keep your offline data, or clear the recent-files list. Clearing recents does not delete any studio document.</p></section>
+<section><h2>Contact</h2><p>Privacy questions can go to @platohe on GitHub: https://github.com/platohe</p></section>
+
+</main>
+</body>
+</html>

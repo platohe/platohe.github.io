@@ -1,0 +1,1 @@
+import{u as e}from"./chunk-OANWZUZO-MGWmv0Az.js";e();var t=async(n,a)=>({bundlePath:new URL(""+new URL("unaccent.tar-CsVIev5l.gz",import.meta.url).href,import.meta.url)}),c={name:"unaccent",setup:t};export{c as unaccent};

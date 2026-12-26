@@ -1,0 +1,1 @@
+import{u as t}from"./chunk-OANWZUZO-MGWmv0Az.js";t();var e=async(r,a)=>({bundlePath:new URL(""+new URL("citext.tar-D4nBlW3P.gz",import.meta.url).href,import.meta.url)}),n={name:"citext",setup:e};export{n as citext};

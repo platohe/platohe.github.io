@@ -1,0 +1,1 @@
+import{u as r}from"./chunk-OANWZUZO-MGWmv0Az.js";r();var t=async(m,e)=>({bundlePath:new URL(""+new URL("pg_trgm.tar-DEhNNnWP.gz",import.meta.url).href,import.meta.url)}),a={name:"pg_trgm",setup:t};export{a as pg_trgm};
