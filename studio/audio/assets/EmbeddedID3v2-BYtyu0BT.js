@@ -1,2 +1,0 @@
-import{v as i,x as t,E as s,y as f}from"./core-DcwGuSk8.js";import{c,T as m}from"./TokenizerView-CmBVE8oR.js";import{I as l}from"./FrameParser-C_8bSCkP.js";async function v(d,e,n,r){if(i(r,n),r<t.len||e.fileInfo.size!==void 0&&r>e.fileInfo.size-e.position)throw new s;const a=c(e,r);try{await f(d,a,n),await a.consumeRemainder()}catch(o){throw o instanceof m?new l(`Embedded ID3v2 read exceeds chunk boundary: ${o.message}`):o}finally{await a.close()}}export{v as p};
-//# sourceMappingURL=EmbeddedID3v2-BYtyu0BT.js.map

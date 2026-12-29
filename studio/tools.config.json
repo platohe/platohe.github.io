@@ -1,6 +1,6 @@
 [
   {
-    "name": "document |STUDIO",
+    "name": "Norma - Document Studio",
     "description": "Microsoft Word-inspired rich document editor with native DOCX support, formatting, and layout tools.",
     "category": "Office",
     "icons": "📝",
@@ -29,7 +29,7 @@
     ]
   },
   {
-    "name": "spreadsheet |STUDIO",
+    "name": "Libra - Spreadsheet Studio",
     "description": "Microsoft Excel-inspired spreadsheet engine with formulas, grid calculation, charting, and XLSX support.",
     "category": "Office",
     "icons": "📈",
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "name": "presentation |STUDIO",
+    "name": "Orion - Presentation Studio",
     "description": "Microsoft PowerPoint-inspired slide deck presentation builder with slide layouts and transitions.",
     "category": "Office",
     "icons": "📽️",
@@ -74,9 +74,9 @@
     ]
   },
   {
-    "name": "note |STUDIO",
+    "name": "Sagitta - Notes Studio",
     "description": "Microsoft OneNote-inspired digital notebook with notebooks, sections, and rich canvas notes.",
-    "category": "Office",
+    "category": "Data",
     "icons": "📓",
     "favicon": "favicon.svg",
     "show": true,
@@ -95,7 +95,7 @@
     ]
   },
   {
-    "name": "pdf |STUDIO",
+    "name": "Reticulum - PDF Studio",
     "description": "Adobe Acrobat-inspired PDF editor, page management, PDF annotations, digital signatures, and forms.",
     "category": "Office",
     "icons": "📕",
@@ -112,8 +112,8 @@
     ]
   },
   {
-    "name": "task |STUDIO",
-    "description": "Jira-inspired sprint planning and management tool with task tracking, burndown charts, and team collaboration.",
+    "name": "Crux - Task Studio",
+    "description": "Jira-inspired sprint planning and management tool with task tracking and burndown charts.",
     "category": "Data",
     "icons": "🏃",
     "favicon": "favicon.svg",
@@ -131,7 +131,7 @@
     ]
   },
   {
-    "name": "whiteboard |STUDIO",
+    "name": "Pictor - Whiteboard Studio",
     "description": "Infinite canvas graphic design, vector illustration, mind maps, and collaborative whiteboard.",
     "category": "Office",
     "icons": "🎨",
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "name": "calendar |STUDIO",
+    "name": "Horologium - Calendar Studio",
     "description": "Microsoft Outlook web-inspired local calendar with day, week, month and agenda views, recurring events, quick-add, and ICS import/export.",
     "category": "Data",
     "icons": "📅",
@@ -171,7 +171,7 @@
     ]
   },
   {
-    "name": "text |STUDIO",
+    "name": "Aquila - Text Studio",
     "description": "VS Code-inspired text editor with mini-map, and command palette.",
     "category": "Office",
     "icons": "💻",
@@ -201,36 +201,8 @@
     ]
   },
   {
-    "name": "audio |STUDIO",
-    "description": "Professional audio editor with waveform visualization, multi-track mixing, and sound analysis.",
-    "category": "Media",
-    "icons": "🎵",
-    "favicon": "favicon.svg",
-    "show": true,
-    "dir": "audiostudio",
-    "path": "audio",
-    "thumbnail": "/thumbnails/audio-studio.png",
-    "accepts": [
-      ".wav",
-      ".mp3",
-      ".ogg",
-      ".flac",
-      ".m4a",
-      ".mid",
-      ".midi"
-    ],
-    "mime": [
-      "audio/wav",
-      "audio/mpeg",
-      "audio/ogg",
-      "audio/flac",
-      "audio/mp4",
-      "audio/midi"
-    ]
-  },
-  {
-    "name": "music |STUDIO",
-    "description": "Pattern-based music workstation: audio-clock transport, synthesised instruments, step sequencer, patterns and local .nxm projects.",
+    "name": "Lyra - Music Studio",
+    "description": "Music workstation with two modes: compose patterns with synthesisers, sequencer, piano roll and .nxm projects, or edit multitrack audio with recording, takes and mixdown export.",
     "category": "Media",
     "icons": "🎹",
     "favicon": "favicon.svg",
@@ -244,6 +216,9 @@
       ".midi",
       ".wav",
       ".mp3",
+      ".ogg",
+      ".flac",
+      ".m4a",
       ".gp",
       ".gp3",
       ".gp4",
@@ -262,11 +237,14 @@
       "application/json",
       "audio/midi",
       "audio/wav",
-      "audio/mpeg"
+      "audio/mpeg",
+      "audio/ogg",
+      "audio/flac",
+      "audio/mp4"
     ]
   },
   {
-    "name": "photo |STUDIO",
+    "name": "Lynx - Photo Studio",
     "description": "Image manipulation, filters, photo enhancements, batch conversion, and layer composition.",
     "category": "Media",
     "icons": "🖼️",
@@ -296,7 +274,7 @@
     ]
   },
   {
-    "name": "video |STUDIO",
+    "name": "Cygnus - Video Studio",
     "description": "Full-fledged timeline video editor with multi-track sequencing, effects, transcoding, and WebCodecs export.",
     "category": "Media",
     "icons": "🎬",
@@ -319,9 +297,9 @@
     ]
   },
   {
-    "name": "pipe |STUDIO",
+    "name": "Eridanus - Pipe Studio",
     "description": "Universal data transformation pipeline, schema mapping, format conversion, and visual data flows.",
-    "category": "Office",
+    "category": "Data",
     "icons": "📊",
     "favicon": "logo.svg",
     "show": true,
@@ -349,7 +327,7 @@
     ]
   },
   {
-    "name": "vault |STUDIO",
+    "name": "Draco - Vault Studio",
     "description": "Zero-knowledge encrypted password vault with AES-256-GCM encryption, TOTP 2FA, and password generator.",
     "category": "Data",
     "icons": "🔐",
@@ -366,7 +344,7 @@
     ]
   },
   {
-    "name": "archive |STUDIO",
+    "name": "Corvus - Archive Studio",
     "description": "Your files, organized. Library, backup, compare, and sync — local-first, with optional cloud.",
     "category": "Data",
     "icons": "📁",
@@ -391,7 +369,7 @@
     ]
   },
   {
-    "name": "record |STUDIO",
+    "name": "Delphinus - Record Studio",
     "description": "Local-first records, tables and apps — finance, inventory and recipes built in.",
     "category": "Data",
     "icons": "🗄️",
@@ -416,7 +394,7 @@
     ]
   },
   {
-    "name": "reading |STUDIO",
+    "name": "Pegasus - Reading Studio",
     "description": "Read-it-later, bookmarks and RSS feeds — offline reader with highlights, all local.",
     "category": "Data",
     "icons": "📚",
@@ -443,7 +421,7 @@
     ]
   },
   {
-    "name": "knowledge |STUDIO",
+    "name": "Andromeda - Knowledge Studio",
     "description": "Upload documents, ask questions, get cited answers. A local-first knowledge base with quotes on every claim, publishable as one offline HTML file.",
     "category": "Data",
     "icons": "🧠",

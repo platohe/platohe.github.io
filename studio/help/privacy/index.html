@@ -26,13 +26,13 @@ li { margin-bottom: 6px; }
 <body>
 <main class="doc-shell" data-pagefind-body>
 <nav class="doc-nav" data-pagefind-ignore>
-<span class="doc-brand">STUDIO Suite</span>
+<span class="doc-brand">Universe</span>
 <a href="../../">Portal home</a>
-<a href="../../privacy">Open the privacy notes in STUDIO Suite</a>
+<a href="../../privacy">Open the privacy notes in Universe</a>
 </nav>
 <h1>Privacy Notes</h1>
 <p class="doc-desc">What stays on your device, and the two things that do not.</p>
-<section><h2>Overview</h2><p>STUDIO Suite is a local-first, browser-native platform. Your documents, images, audio, and projects are processed inside your browser and are never uploaded. There are no accounts, no analytics, and no tracking.</p></section>
+<section><h2>Overview</h2><p>Universe is a local-first, browser-native platform. Your documents, images, audio, and projects are processed inside your browser and are never uploaded. There are no accounts, no analytics, and no tracking.</p></section>
 <section><h2>What stays on your device</h2><ul><li>Every file you open is read and edited in browser memory. Nothing is transmitted to a server.</li><li>Each studio stores its projects in IndexedDB, the Origin Private File System, or the file you pick through the File System Access API.</li><li>The portal stores two preferences in localStorage: your light/dark theme choice under the suite-wide studio:theme key (shared with the studios on this origin) and the studios you pinned to Quick Access. Both are removable by clearing site data.</li></ul></section>
 <section><h2>Network requests</h2><p>The portal itself is static HTML, CSS, and JavaScript served from this site. Two things do reach the network:</p><ul><li>Web fonts. Typefaces are loaded from Google Fonts, which receives your IP address and user agent as part of serving the font files. No cookie or account is involved. Once the fonts are cached, they are served locally.</li><li>Optional peer sync. Sync Studio moves files over WebRTC directly between the devices you pair. Data goes device-to-device; the signaling step only exchanges connection details.</li></ul></section>
 <section><h2>No telemetry</h2><p>There is no analytics script, no error reporting beacon, no advertising pixel, and no third-party script beyond the font stylesheet.</p></section>
