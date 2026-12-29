@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "buildId": "6f163bcacdede6ad-my9au53z",
-  "metaCacheTag": "6f163bcacdede6ad-my9au53z",
-  "generatedAt": "2026-12-29T22:50:07.697Z",
+  "buildId": "6f163bcacdede6ad-my9bu0c1",
+  "metaCacheTag": "6f163bcacdede6ad-my9bu0c1",
+  "generatedAt": "2026-12-29T23:18:01.093Z",
   "pageCount": 24,
   "pagefind": {
     "bundle": "pagefind/pagefind.js"
@@ -96,8 +96,8 @@
     "pagefind/wasm.unknown.pagefind"
   ],
   "shellAssets": [
-    "assets/index-BS-yN0db.css",
-    "assets/index-Cc5RE5M1.js",
-    "assets/serviceWorker-PG2tnjU_.js"
+    "assets/index-BxvNzDBV.css",
+    "assets/index-DZBx1Hml.js",
+    "assets/serviceWorker-BjjZzi0L.js"
   ]
 }

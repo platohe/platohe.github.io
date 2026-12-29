@@ -8,10 +8,10 @@
 <br>A data visualization studio with 40+ interactive chart types, dataset imports, and embeddable widgets — search and filter charts by data type and tags, all in your browser.
 <br><br><img src="images/visualizationstudio.png?raw=true" /><br><br>
 
-[ASCII Art (2026)](https://platohe.github.io/ascii/)
-<br>An ASCII art studio in your browser: render text as big FIGlet banner art, convert any image to ASCII art, and turn unicode text into plain ASCII — no accounts, all local.
-<br><br><img src="images/asciistudio.png?raw=true" /><br><br>
-
+---
+[Marvelous ASCII! (2023)](http://platohe.github.io/asciiart/)
+<br>A collection of marvelous ASCII, including Emotion Icon, FIGlet, Fancy Text, ASCIIfy Image, Glitch Text(Zalgo), Cow Say, and ASCII Art 
+<br><br><img src="images/asciiart.png?raw=true" /><br><br>
 
 ---
 [Awesome Ideas! (2022)](https://platohe.github.io/idea/)
@@ -23,10 +23,6 @@
 <br>A collection of astonishing fireworks! - Just Enjoy It!
 <br><br><img src="images/fireworks.png?raw=true" /><br><br>
 
----
-[Marvelous ASCII! (2020)](http://platohe.github.io/asciiart/)
-<br>A collection of marvelous ASCII, including Emotion Icon, FIGlet, Fancy Text, ASCIIfy Image, Glitch Text(Zalgo), Cow Say, and ASCII Art 
-<br><br><img src="images/asciiart.png?raw=true" /><br><br>
 
 ---
 [Stunning Effects! (2020)](http://platohe.github.io/effects/)
