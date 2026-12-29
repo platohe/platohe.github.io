@@ -1,8 +1,8 @@
 ## Most recent personal pojects
 ---
-[Studio (2026)](https://platohe.github.io/studio/)
-<br>STUDIO Suite was built to prove that you can have professional-grade tools without subscriptions, accounts, or cloud dependency. Every studio runs entirely in your browser, processes your files locally, and stores your data on your device.
-<br><br><img src="images/studio.png?raw=true" /><br><br>
+[Universe (2027)](https://platohe.github.io/studio/)
+<br>Universe was built to prove that you can have professional-grade tools without subscriptions, accounts, or cloud dependency. Every studio runs entirely in your browser, processes your files locally, and stores your data on your device.
+<br><br><img src="images/universe.png?raw=true" /><br><br>
 
 [Visualization (2026)](https://platohe.github.io/visualization/)
 <br>A data visualization studio with 40+ interactive chart types, dataset imports, and embeddable widgets — search and filter charts by data type and tags, all in your browser.
