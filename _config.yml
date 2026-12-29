@@ -2,8 +2,8 @@ title: Plato He # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description:
   > # your text below (remove <br> elements if you don't need line breaks)
- A passionate engineer whose journey spans decades of technology — from writing in Assembly, FORTRAN, C/C++ to building modern full-stack applications with Python, TypeScript, Rust. Today, that foundation is augmented by hands-on work with AI technologies: using LLMs, agentic tooling, and AI-assisted code generation to ship higher-quality software, faster.
- <br><br>
+Decades of software engineering across the full spectrum — Assembly, FORTRAN, Pascal, C/C++, Java, Go, JavaScript/TypeScript, Python, Rust; mission-critical systems, desktop, web, and mobile apps — now applied to building entirely with AI. LLMs and agentic coding tools handle the heavy lifting; decades of judgment steer.
+<br><br>
 
 theme: jekyll-theme-minimal
 google_analytics: UA-000000-0 # your Google Analytics tracking ID here
