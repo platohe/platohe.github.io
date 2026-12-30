@@ -1,6 +1,6 @@
 ## Selected pojects
 ---
-[Universe (2027)](https://platohe.github.io/studio/)
+[Mythos (2027)](https://platohe.github.io/mythos/)
 <br>Mythos was built to prove that you can have professional-grade tools without subscriptions, accounts, or cloud dependency. Every studio runs entirely in your browser, processes your files locally, and stores your data on your device.
 <br><br><img src="images/mythos.png?raw=true" /><br><br>
 
