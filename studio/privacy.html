@@ -3,17 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Notes — Universe</title>
+  <title>Privacy Notes — Mythos</title>
   <meta name="robots" content="noindex" />
   <!--
     The privacy notes are a normal portal page now (/privacy), with the site's own
     header, search, and footer. This file stays as a redirect so older links and
     bookmarks that point at privacy.html still land on the real page.
+
+    The target must NOT be './privacy': hosts with extensionless-URL resolution
+    (GitHub Pages) answer /privacy with THIS file, so that redirect loops
+    forever and renders a blank page. './?/privacy' instead loads the portal
+    shell at the mount root; the '?/' shim in index.html restores the route
+    before the router mounts — the same path the 404.html fallback uses.
   -->
-  <meta http-equiv="refresh" content="0;url=./privacy" />
-  <script>location.replace('./privacy' + location.search + location.hash);</script>
+  <meta http-equiv="refresh" content="0;url=./?/privacy" />
+  <script>location.replace('./?/privacy' + location.search + location.hash);</script>
 </head>
 <body style="font-family: system-ui, sans-serif; padding: 40px; line-height: 1.6;">
-  <p>Privacy notes have moved to <a href="./privacy">the privacy page</a>.</p>
+  <p>Privacy notes have moved to <a href="./?/privacy">the privacy page</a>.</p>
 </body>
 </html>

@@ -3,7 +3,7 @@
   "slides": [
     {
       "id": "sample-slide-1",
-      "title": "Welcome to Orion - Presentation Studio",
+      "title": "Welcome to Hermes - Presentation Studio",
       "background": "#0f172a",
       "layout": "title-slide",
       "transition": "fade",
@@ -17,7 +17,7 @@
           "y": 28,
           "width": 84,
           "height": 18,
-          "content": "Welcome to Orion - Presentation Studio",
+          "content": "Welcome to Hermes - Presentation Studio",
           "style": {
             "fontSize": 44,
             "bold": true,

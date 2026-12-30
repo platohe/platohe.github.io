@@ -19,13 +19,13 @@
   var FALLBACK_BUILD_ID = 'unversioned';
   var PORTAL_ROUTES = [
     'studios',
+    'data',
     'documents',
     'learn',
     'about',
     'license',
     'feedback',
     'privacy',
-    'changelog',
   ];
 
   function sanitizeBuildId(value) {

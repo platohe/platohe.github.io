@@ -1,6 +1,6 @@
 [
   {
-    "name": "Norma - Document Studio",
+    "name": "Athena - Document Studio",
     "description": "Microsoft Word-inspired rich document editor with native DOCX support, formatting, and layout tools.",
     "category": "Office",
     "icons": "📝",
@@ -29,7 +29,7 @@
     ]
   },
   {
-    "name": "Libra - Spreadsheet Studio",
+    "name": "Ptolemy - Spreadsheet Studio",
     "description": "Microsoft Excel-inspired spreadsheet engine with formulas, grid calculation, charting, and XLSX support.",
     "category": "Office",
     "icons": "📈",
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "name": "Orion - Presentation Studio",
+    "name": "Hermes - Presentation Studio",
     "description": "Microsoft PowerPoint-inspired slide deck presentation builder with slide layouts and transitions.",
     "category": "Office",
     "icons": "📽️",
@@ -74,7 +74,7 @@
     ]
   },
   {
-    "name": "Sagitta - Notes Studio",
+    "name": "Calliope - Notes Studio",
     "description": "Microsoft OneNote-inspired digital notebook with notebooks, sections, and rich canvas notes.",
     "category": "Data",
     "icons": "📓",
@@ -95,7 +95,7 @@
     ]
   },
   {
-    "name": "Reticulum - PDF Studio",
+    "name": "Hephaestus - PDF Studio",
     "description": "Adobe Acrobat-inspired PDF editor, page management, PDF annotations, digital signatures, and forms.",
     "category": "Office",
     "icons": "📕",
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "name": "Crux - Task Studio",
+    "name": "Atlas - Task Studio",
     "description": "Jira-inspired sprint planning and management tool with task tracking and burndown charts.",
     "category": "Data",
     "icons": "🏃",
@@ -131,7 +131,7 @@
     ]
   },
   {
-    "name": "Pictor - Whiteboard Studio",
+    "name": "Daedalus - Whiteboard Studio",
     "description": "Infinite canvas graphic design, vector illustration, mind maps, and collaborative whiteboard.",
     "category": "Office",
     "icons": "🎨",
@@ -154,7 +154,7 @@
     ]
   },
   {
-    "name": "Horologium - Calendar Studio",
+    "name": "Kronos - Calendar Studio",
     "description": "Microsoft Outlook web-inspired local calendar with day, week, month and agenda views, recurring events, quick-add, and ICS import/export.",
     "category": "Data",
     "icons": "📅",
@@ -171,7 +171,7 @@
     ]
   },
   {
-    "name": "Aquila - Text Studio",
+    "name": "Prometheus - Text Studio",
     "description": "VS Code-inspired text editor with mini-map, and command palette.",
     "category": "Office",
     "icons": "💻",
@@ -201,7 +201,7 @@
     ]
   },
   {
-    "name": "Lyra - Music Studio",
+    "name": "Orpheus - Music Studio",
     "description": "Music workstation with two modes: compose patterns with synthesisers, sequencer, piano roll and .nxm projects, or edit multitrack audio with recording, takes and mixdown export.",
     "category": "Media",
     "icons": "🎹",
@@ -244,7 +244,7 @@
     ]
   },
   {
-    "name": "Lynx - Photo Studio",
+    "name": "Helios - Photo Studio",
     "description": "Image manipulation, filters, photo enhancements, batch conversion, and layer composition.",
     "category": "Media",
     "icons": "🖼️",
@@ -274,7 +274,7 @@
     ]
   },
   {
-    "name": "Cygnus - Video Studio",
+    "name": "Dionysus - Video Studio",
     "description": "Full-fledged timeline video editor with multi-track sequencing, effects, transcoding, and WebCodecs export.",
     "category": "Media",
     "icons": "🎬",
@@ -344,7 +344,7 @@
     ]
   },
   {
-    "name": "Corvus - Archive Studio",
+    "name": "Mnemosyne - Archive Studio",
     "description": "Your files, organized. Library, backup, compare, and sync — local-first, with optional cloud.",
     "category": "Data",
     "icons": "📁",
@@ -369,7 +369,7 @@
     ]
   },
   {
-    "name": "Delphinus - Record Studio",
+    "name": "Themis - Record Studio",
     "description": "Local-first records, tables and apps — finance, inventory and recipes built in.",
     "category": "Data",
     "icons": "🗄️",
@@ -421,7 +421,7 @@
     ]
   },
   {
-    "name": "Andromeda - Knowledge Studio",
+    "name": "Metis - Knowledge Studio",
     "description": "Upload documents, ask questions, get cited answers. A local-first knowledge base with quotes on every claim, publishable as one offline HTML file.",
     "category": "Data",
     "icons": "🧠",
