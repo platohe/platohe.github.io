@@ -3,8 +3,8 @@
 <br>*Projects from 2026 onward are built with AI-assisted development; earlier projects are hand-crafted without AI.*
 <br>
 
-[Saga (2027)](https://github.com/platohe/saga)
-<br>A suite of 19 team tools — approvals, signatures, status pages, reviews, polls, and more — delivered in one Docker image with no accounts, cloud, or tracking.
+[Saga (2027)](https://platohe.github.io/saga/)
+<br>A suite of team tools — approvals, signatures, status pages, reviews, polls, and more — delivered in one Docker image with no accounts, cloud, or tracking.
 <br><br><img src="images/saga.png?raw=true" /><br><br>
 
 
