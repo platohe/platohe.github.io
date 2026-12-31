@@ -6,22 +6,27 @@
     // GitHub Pages SPA deep-link fallback — THIS FILE MUST BE PUBLISHED AT THE
     // SITE ROOT (something.github.io/404.html), not inside the portal folder.
     // GitHub Pages only uses the 404.html at the root of the served site; a copy
-    // under /studio/ is an ordinary file and never answers a missed request.
+    // under /mythos/ is an ordinary file and never answers a missed request.
     //
-    // Pages cannot see client-side routes, so a refresh on /studio/about is
+    // Pages cannot see client-side routes, so a refresh on /mythos/about is
     // handled here and the route is forwarded to the shell as '?/about', where
     // the shim in portal/index.html restores it before the router mounts.
     (function () {
-      var base = '/studio/';
+      var base = '/mythos/';
       var l = window.location;
+      // Legacy links from before the rename: /studio/... -> /mythos/...
+      if (l.pathname === '/studio' || l.pathname.indexOf('/studio/') === 0) {
+        l.replace('/mythos' + l.pathname.replace(/^\/studio/, '') + l.search + l.hash);
+        return;
+      }
       if (l.pathname.indexOf(base) === 0) {
         l.replace(base + '?/' + l.pathname.slice(base.length) + l.hash);
       }
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page Not Found — STUDIO Suite</title>
-  <meta name="description" content="That page doesn't exist in STUDIO Suite. Head back to the studio list or the guides." />
+  <title>Page Not Found — Mythos</title>
+  <meta name="description" content="That page doesn't exist in Mythos. Head back to the studio list or the guides." />
   <meta name="robots" content="noindex" />
   <meta name="theme-color" content="#0067c0" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%230067c0'/><stop offset='100%25' stop-color='%2300a8e8'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><path d='M16 32L28 44L48 20' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>" />
@@ -81,8 +86,8 @@
 <body>
   <main class="card">
     <div class="brand">
-      <div class="mark" aria-hidden="true">S</div>
-      <span class="brand-name">STUDIO Suite</span>
+      <div class="mark" aria-hidden="true">M</div>
+      <span class="brand-name">Mythos</span>
     </div>
 
     <span class="code">404 · NOT FOUND</span>
@@ -91,9 +96,9 @@
     <p>Everything in the suite is reachable from the studio list.</p>
 
     <div class="actions">
-      <a class="btn btn-primary" href="/studio/">Back to the portal</a>
-      <a class="btn btn-ghost" href="/studio/studios">Browse studios</a>
-      <a class="btn btn-ghost" href="/studio/learn">Read the guides</a>
+      <a class="btn btn-primary" href="/mythos/">Back to the portal</a>
+      <a class="btn btn-ghost" href="/mythos/studios">Browse studios</a>
+      <a class="btn btn-ghost" href="/mythos/learn">Read the guides</a>
     </div>
 
     <p class="hint">Tip: press <kbd>Ctrl</kbd> + <kbd>K</kbd> inside the portal to search and launch any studio.</p>
