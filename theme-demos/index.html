@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme demos — Plato He home page</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f5f7; color: #111827; line-height: 1.55; }
+  header.page { background: #111827; color: #fff; padding: 40px 24px 34px; }
+  header.page .wrap { max-width: 1320px; margin: 0 auto; }
+  header.page h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.02em; }
+  header.page p { margin: 6px 0 0; color: #c7d2de; max-width: 860px; font-size: 15px; }
+  header.page .hint { margin-top: 14px; font-size: 13px; color: #93c5fd; }
+  main { max-width: 1320px; margin: 0 auto; padding: 28px 24px 64px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 22px; }
+  .theme-card { background: #fff; border: 1px solid #e1e5ea; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05); display: flex; flex-direction: column; }
+  .shot { aspect-ratio: 1280 / 800; overflow: hidden; background: #eceff3; border-bottom: 1px solid #e1e5ea; position: relative; }
+  .shot iframe { width: 1280px; height: 800px; border: 0; transform-origin: top left; pointer-events: none; background: #fff; }
+  .meta { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; }
+  .title-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .title-row h2 { margin: 0; font-size: 18px; letter-spacing: -0.01em; }
+  .badge { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .badge.builtin { background: #e8f3ec; color: #1c6b3a; }
+  .badge.remote { background: #e8effc; color: #1d4ed8; }
+  .meta p { margin: 0; font-size: 13.5px; color: #4b5563; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .links a { font-size: 13px; text-decoration: none; color: #374151; padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 8px; }
+  .links a:hover { border-color: #6b7280; }
+  .links a.primary { background: #111827; color: #fff; border-color: #111827; }
+  .links a.primary:hover { background: #1f2937; }
+</style>
+</head>
+<body>
+<header class="page">
+  <div class="wrap">
+    <h1>Theme demos — Plato He home page</h1>
+    <p>Each preview below uses your real site content (name, bio, six projects, descriptions, tags, and screenshots) rendered in a different GitHub Pages–compatible theme.</p>
+    <p class="hint">Previews are static snapshots. Click <strong>Open demo</strong> for the full-size page, or <strong>Live theme site</strong> to see the original theme demo.</p>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/minimal/index.html" title="Minimal (current) preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Minimal (current)</h2>
+          <span class="badge builtin">Built-in</span>
+        </div>
+        <p>The theme you use today. Simple left sidebar with logo and one-column content.</p>
+        <div class="links">
+          <a class="primary" href="demos/minimal/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://pages-themes.github.io/minimal/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/pages-themes/minimal" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/cayman/index.html" title="Cayman preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Cayman</h2>
+          <span class="badge builtin">Built-in</span>
+        </div>
+        <p>Teal gradient header banner with centered title, tagline, and buttons. Zero setup.</p>
+        <div class="links">
+          <a class="primary" href="demos/cayman/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://pages-themes.github.io/cayman/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/pages-themes/cayman" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/architect/index.html" title="Architect preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Architect</h2>
+          <span class="badge builtin">Built-in</span>
+        </div>
+        <p>Slate header block with project title, tagline, and GitHub button. Zero setup.</p>
+        <div class="links">
+          <a class="primary" href="demos/architect/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://pages-themes.github.io/architect/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/pages-themes/architect" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/modernist/index.html" title="Modernist preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Modernist</h2>
+          <span class="badge builtin">Built-in</span>
+        </div>
+        <p>Bold typographic sidebar layout with large header text and GitHub links. Zero setup.</p>
+        <div class="links">
+          <a class="primary" href="demos/modernist/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://pages-themes.github.io/modernist/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/pages-themes/modernist" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/slate/index.html" title="Slate preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Slate</h2>
+          <span class="badge builtin">Built-in</span>
+        </div>
+        <p>Dark gradient header with bold title and two action buttons. Zero setup.</p>
+        <div class="links">
+          <a class="primary" href="demos/slate/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://pages-themes.github.io/slate/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/pages-themes/slate" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/minimal-mistakes/index.html" title="Minimal Mistakes preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Minimal Mistakes</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Hero banner + 3-column project cards with screenshots and buttons. Great for portfolios.</p>
+        <div class="links">
+          <a class="primary" href="demos/minimal-mistakes/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://mmistakes.github.io/minimal-mistakes/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/mmistakes/minimal-mistakes" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/beautiful-jekyll/index.html" title="Beautiful Jekyll preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Beautiful Jekyll</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Fixed navbar with avatar, centered hero, jumbotron, and Bootstrap card grid.</p>
+        <div class="links">
+          <a class="primary" href="demos/beautiful-jekyll/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://beautifuljekyll.com/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/daattali/beautiful-jekyll" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/hydejack/index.html" title="Hydejack preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Hydejack</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Dark fixed sidebar with avatar and accent color, content cards in a two-column grid.</p>
+        <div class="links">
+          <a class="primary" href="demos/hydejack/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://hydejack.com/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/hydecorp/hydejack" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/moonwalk/index.html" title="Moonwalk preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Moonwalk</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Minimal monospace blog-style layout with project cards, dashed rules, and light/dark support.</p>
+        <div class="links">
+          <a class="primary" href="demos/moonwalk/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://abhinavs.github.io/moonwalk/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/abhinavs/moonwalk" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/forty/index.html" title="Forty preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Forty</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Full-screen hero banner and a 3x2 grid of image tiles linking to each project.</p>
+        <div class="links">
+          <a class="primary" href="demos/forty/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://andrewbanchich.github.io/forty-jekyll-theme/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/andrewbanchich/forty-jekyll-theme" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="theme-card">
+      <div class="shot"><iframe src="demos/basically-basic/index.html" title="Basically Basic preview" loading="lazy" scrolling="no"></iframe></div>
+      <div class="meta">
+        <div class="title-row">
+          <h2>Basically Basic</h2>
+          <span class="badge remote">Remote theme</span>
+        </div>
+        <p>Fixed sidebar navigation with a photo hero, intro text, and a list of project entries.</p>
+        <div class="links">
+          <a class="primary" href="demos/basically-basic/index.html" target="_blank" rel="noopener">Open demo</a>
+          <a href="https://mmistakes.github.io/jekyll-theme-basically-basic/" target="_blank" rel="noopener">Live theme site</a>
+          <a href="https://github.com/mmistakes/jekyll-theme-basically-basic" target="_blank" rel="noopener">Repo</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+<script>
+  function scaleShots() {
+    document.querySelectorAll('.shot').forEach(function (shot) {
+      var f = shot.querySelector('iframe');
+      if (!f) return;
+      var s = shot.clientWidth / 1280;
+      f.style.transform = 'scale(' + s + ')';
+      f.style.height = (shot.clientHeight / s) + 'px';
+    });
+  }
+  window.addEventListener('resize', scaleShots);
+  window.addEventListener('load', scaleShots);
+  scaleShots();
+</script>
+</body>
+</html>
