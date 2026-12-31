@@ -1,0 +1,18 @@
+{
+  "name": "Galileo - Quiz",
+  "short_name": "Galileo",
+  "description": "host-run timed questions with a score and a leaderboard. Part of the Saga suite.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1f6feb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

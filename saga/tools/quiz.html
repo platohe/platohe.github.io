@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1226" />
+    <meta name="description" content="Galileo - Quiz: One live quiz. The host starts each timed question, participants answer once, and a score and leaderboard show at the end." />
+    <title>Galileo - Quiz — Saga</title>
+    <script src="../assets/theme.js"></script>
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/portal.css?v=9" />
+    <script src="../assets/portal.js?v=10" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a class="brand-section" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+          <span class="brand-info">
+            <span class="brand-name">Saga</span>
+            <span class="brand-sub">Team Tools</span>
+          </span>
+        </a>
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link" href="../index.html">Home</a>
+          <a class="nav-link" href="../tools.html">Tools</a>
+          <a class="nav-link" href="../docs.html">Docs</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+            <span class="theme-icon theme-icon-dark" aria-hidden="true">&#9790;</span>
+            <span class="theme-icon theme-icon-light" aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="portal-main" id="main-content" role="main">
+      <div class="shell shell-narrow">
+        <div class="page-header">
+          <p class="breadcrumb"><a href="../index.html">Saga</a> <span aria-hidden="true">/</span> <a href="../tools.html">Tools</a> <span aria-hidden="true">/</span> <span>Galileo - Quiz</span></p>
+          <h1>Galileo - Quiz</h1>
+          <p class="page-subtitle">Host-run timed questions with a score and leaderboard. Part of the Saga suite. Self-hosted only.</p>
+          <div class="inline-actions">
+            <a class="btn-launch" href="../quiz/">Open the app</a>
+            <a class="btn-outline" href="../tools.html">All tools</a>
+          </div>
+        </div>
+        <div class="prose">
+          <h2>The job</h2>
+          <p>A host writes quiz questions with options and one correct option, then starts the quiz during a meeting. One question is open at a time for a fixed number of seconds. Each participant answers once per question. When the quiz ends, everyone sees their score, and the leaderboard shows on the host page and to participants unless the host hides it.</p>
+          <h2>How it works</h2>
+          <ul>
+            <li>Host creates the quiz with question lines (Question | option 1 | option 2 | ... | correct option number) and seconds per question.</li>
+            <li>Participants join before the start. The host clicks "Start quiz", then "Next question" after each timed question.</li>
+            <li>Each participant picks one option before the timer runs out. Answers cannot change.</li>
+            <li>At the end the host sees the leaderboard and correct answers, and exports JSON, CSV, or PDF. Data expires after 14 days by default.</li>
+          </ul>
+          <h2>Status</h2>
+          <div class="note-box"><p>This tool is built and available in the Saga image (slug <code>quiz/</code>).</p></div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <span class="footer-brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+            <p class="footer-brand-name">Saga</p>
+          </div>
+          <p class="footer-brand-tagline">Team tools that run on your own server. One Docker image, twenty tools, data deleted when the session expires.</p>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Pages</h2>
+          <ul>
+            <li><a class="footer-link" href="../index.html">Home</a></li>
+            <li><a class="footer-link" href="../tools.html">Tools</a></li>
+            <li><a class="footer-link" href="../docs.html">Docs</a></li>
+            <li><a class="footer-link" href="../docs.html#accessibility">Accessibility statement</a></li>
+            <li><a class="footer-link" href="../docs.html#security">Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Resources</h2>
+          <ul>
+            <li><a class="footer-link" href="../docs.html#install">Install</a></li>
+            <li><a class="footer-link" href="../docs.html#backup">Backup and restore</a></li>
+            <li><a class="footer-link" href="../docs.html#privacy">Data and privacy</a></li>
+            <li><a class="footer-link" href="../docs.html#license">License</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Tools</h2>
+          <ul>
+          <li><a class="footer-link" href="../tools/approval-link.html">Da Vinci - Approval Link</a></li>
+          <li><a class="footer-link" href="../tools/letter-signing.html">Gutenberg - Letter Signing</a></li>
+          <li><a class="footer-link" href="../tools/status-page.html">Faraday - Status Page</a></li>
+          <li><a class="footer-link" href="../tools/review-panel.html">Turing - Review Panel</a></li>
+          <li><a class="footer-link" href="../tools/feedback-360.html">Einstein - 360 Feedback</a></li>
+          <li><a class="footer-link" href="../tools/access-review.html">Darwin - Access Review</a></li>
+          <li><a class="footer-link" href="../tools/asset-confirmation.html">Maxwell - Asset Confirmation</a></li>
+          <li><a class="footer-link" href="../tools/translation-review.html">Lavoisier - Translation Review</a></li>
+          <li><a class="footer-link" href="../tools/meeting-commitments.html">Franklin - Commitments</a></li>
+          <li><a class="footer-link" href="../tools/event-page.html">Newton - Event Page</a></li>
+          <li><a class="footer-link" href="../tools/poll.html">Rousseau - Poll</a></li>
+          <li><a class="footer-link" href="../tools/live-session.html">Socrates - Live Session</a></li>
+          <li><a class="footer-link" href="../tools/intake.html">Curie - Intake</a></li>
+          <li><a class="footer-link" href="../tools/sealed-submission.html">Copernicus - Sealed Submission</a></li>
+          <li><a class="footer-link" href="../tools/delphi.html">Shakespeare - Delphi Panel</a></li>
+          <li><a class="footer-link" href="../tools/auction.html">Archimedes - Auction</a></li>
+          <li><a class="footer-link" href="../tools/matching.html">Euler - Matching</a></li>
+          <li><a class="footer-link" href="../tools/quiz.html">Galileo - Quiz</a></li>
+          <li><a class="footer-link" href="../tools/queue.html">Aristotle - Agenda Queue</a></li>
+          <li><a class="footer-link" href="../tools/greeting-card.html">Dickens - Group Card</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>&copy; 2026 Saga</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>AGPL-3.0</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>20 team tools</span>
+        </div>
+        <div class="footer-bottom-right">
+          <span>Self-hosted only</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>No external services</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

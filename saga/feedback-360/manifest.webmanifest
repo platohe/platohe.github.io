@@ -1,0 +1,18 @@
+{
+  "name": "Einstein - 360 Feedback",
+  "short_name": "Einstein",
+  "description": "One 360 review cycle with strong rater anonymity. Part of the Saga suite.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1f6feb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

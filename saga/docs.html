@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1226" />
+    <meta name="description" content="Saga docs: install, upgrade, backup, restore, security, and accessibility." />
+    <title>Saga — Docs</title>
+    <script src="./assets/theme.js"></script>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/portal.css?v=9" />
+    <script src="./assets/portal.js?v=10" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a class="brand-section" href="./index.html">
+          <span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+          <span class="brand-info">
+            <span class="brand-name">Saga</span>
+            <span class="brand-sub">Team Tools</span>
+          </span>
+        </a>
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link" href="./tools.html">Tools</a>
+          <a class="nav-link active" href="./docs.html" aria-current="page">Docs</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+            <span class="theme-icon theme-icon-dark" aria-hidden="true">&#9790;</span>
+            <span class="theme-icon theme-icon-light" aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="portal-main" id="main-content" role="main">
+      <div class="shell shell-narrow">
+        <div class="page-header">
+          <h1>Saga docs</h1>
+          <p class="page-subtitle">Install, upgrade, backup, restore, security, and accessibility notes. The full operations guide lives in <code>docs/ops.md</code> in the source tree.</p>
+        </div>
+        <div class="prose">
+          <h2 id="install">Install</h2>
+          <pre class="code-block"><code>docker build -t saga:local .
+docker run -d --name saga -p 3000:3000 -v saga-data:/data -e BASE_URL=http://localhost:3000 saga:local</code></pre>
+          <p>Health check: <code>GET /healthz</code> returns <code>{"ok":true,...}</code>. Set <code>BASE_URL</code> to your real <code>https://</code> URL in production.</p>
+
+          <h2 id="tools">Tools</h2>
+          <table class="data-table">
+            <thead>
+              <tr><th scope="col">Tool</th><th scope="col">Path</th><th scope="col">Default TTL</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Da Vinci - Approval Link</strong></td><td><code>/approval-link/</code></td><td>30 days</td></tr>
+              <tr><td><strong>Gutenberg - Letter Signing</strong></td><td><code>/letter-signing/</code></td><td>30 days (30 days after a deadline)</td></tr>
+              <tr><td><strong>Faraday - Status Page</strong></td><td><code>/status-page/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Turing - Review Panel</strong></td><td><code>/review-panel/</code></td><td>30 days</td></tr>
+              <tr><td><strong>Einstein - 360 Feedback</strong></td><td><code>/feedback-360/</code></td><td>45 days</td></tr>
+              <tr><td><strong>Darwin - Access Review</strong></td><td><code>/access-review/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Maxwell - Asset Confirmation</strong></td><td><code>/asset-confirmation/</code></td><td>30 days</td></tr>
+              <tr><td><strong>Lavoisier - Translation Review</strong></td><td><code>/translation-review/</code></td><td>30 days</td></tr>
+              <tr><td><strong>Franklin - Commitments</strong></td><td><code>/meeting-commitments/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Newton - Event Page</strong></td><td><code>/event-page/</code></td><td>Event plus 30 days (default 30)</td></tr>
+              <tr><td><strong>Rousseau - Poll</strong></td><td><code>/poll/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Socrates - Live Session</strong></td><td><code>/live-session/</code></td><td>7 days</td></tr>
+              <tr><td><strong>Curie - Intake</strong></td><td><code>/intake/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Copernicus - Sealed Submission</strong></td><td><code>/sealed-submission/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Shakespeare - Delphi Panel</strong></td><td><code>/delphi/</code></td><td>30 days</td></tr>
+              <tr><td><strong>Archimedes - Auction</strong></td><td><code>/auction/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Euler - Matching</strong></td><td><code>/matching/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Galileo - Quiz</strong></td><td><code>/quiz/</code></td><td>14 days</td></tr>
+              <tr><td><strong>Aristotle - Agenda Queue</strong></td><td><code>/queue/</code></td><td>7 days</td></tr>
+              <tr><td><strong>Dickens - Group Card</strong></td><td><code>/greeting-card/</code></td><td>30 days</td></tr>
+            </tbody>
+          </table>
+
+          <h2 id="privacy">Data and privacy</h2>
+          <ul>
+            <li>Data lives in one SQLite database and a <code>files/</code> folder on your mounted volume.</li>
+            <li>Sessions expire and are deleted with their files. The audit table keeps only the session id, action, and time.</li>
+            <li>The server makes no outbound network calls. No CDN, no web fonts, no telemetry.</li>
+            <li>The tool UIs are installable PWAs. The service worker caches only the app shell, never API responses.</li>
+            <li>For 360 feedback, answers are stored without rater ids, the minimum group size is 4, and small groups are merged or hidden. Read <code>docs/anonymity-review.md</code> before a real HR cycle.</li>
+          </ul>
+
+          <h2 id="backup">Backup and restore</h2>
+          <pre class="code-block"><code>docker compose exec saga node -e "
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync('/data/saga.db');
+db.exec(\"VACUUM INTO '/data/backup.db'\");
+db.close();
+"
+docker cp saga:/data ./saga-backup-$(date +%F)</code></pre>
+          <p>Restore: stop the app, copy the database and <code>files/</code> into a new volume, start the app, and check that one session appears.</p>
+
+          <h2 id="security">Security</h2>
+          <ul>
+            <li>Host keys are shown once and stored as SHA-256. Participant tokens are random and stored hashed.</li>
+            <li>State-changing requests check the <code>Origin</code> header. The API sends <code>Cache-Control: no-store</code> and <code>X-Robots-Tag: noindex, nofollow</code>.</li>
+            <li>Uploads are sniffed from bytes (PDF, PNG, JPEG, WebP only), renamed on disk, and served with <code>nosniff</code>.</li>
+            <li>Report vulnerabilities as described in <code>SECURITY.md</code>. We aim to reply within 5 working days and use a 90-day coordinated disclosure window.</li>
+            <li>Procurement pack: <code>docs/security-overview.md</code>, <code>docs/data-flow.md</code>, <code>docs/threat-model.md</code>, <code>docs/sbom.json</code>.</li>
+          </ul>
+
+          <h2 id="accessibility">Accessibility statement</h2>
+          <p>Saga targets <strong>WCAG 2.2 AA</strong> (EN 301 549). Every host and participant view is built to be used by keyboard, with visible focus, 4.5:1 contrast, labelled inputs, semantic headings, the page <code>lang</code> attribute, and support for 320 px width and 200% zoom.</p>
+          <p>Automated checks run axe-core against each tool page and the portal with zero tolerated violations (see <code>scripts/a11y-check.mjs</code>). Manual checks still needed: a full screen-reader pass and 200% zoom pass on host and participant pages.</p>
+          <p><strong>Known gaps and feedback:</strong> open an issue in the project repository or contact the maintainer listed in <code>SECURITY.md</code>. We aim to answer accessibility reports within 5 working days.</p>
+
+          <h2 id="license">License</h2>
+          <p>Saga is free software under AGPL-3.0. The source code is in the project repository; the portal is a static site and holds no company data.</p>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <span class="footer-brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+            <p class="footer-brand-name">Saga</p>
+          </div>
+          <p class="footer-brand-tagline">Team tools that run on your own server. One Docker image, twenty tools, data deleted when the session expires.</p>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Pages</h2>
+          <ul>
+            <li><a class="footer-link" href="./index.html">Home</a></li>
+            <li><a class="footer-link" href="./tools.html">Tools</a></li>
+            <li><a class="footer-link" href="./docs.html">Docs</a></li>
+            <li><a class="footer-link" href="./docs.html#accessibility">Accessibility statement</a></li>
+            <li><a class="footer-link" href="./docs.html#security">Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Resources</h2>
+          <ul>
+            <li><a class="footer-link" href="./docs.html#install">Install</a></li>
+            <li><a class="footer-link" href="./docs.html#backup">Backup and restore</a></li>
+            <li><a class="footer-link" href="./docs.html#privacy">Data and privacy</a></li>
+            <li><a class="footer-link" href="./docs.html#license">License</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Tools</h2>
+          <ul>
+          <li><a class="footer-link" href="./tools/approval-link.html">Da Vinci - Approval Link</a></li>
+          <li><a class="footer-link" href="./tools/letter-signing.html">Gutenberg - Letter Signing</a></li>
+          <li><a class="footer-link" href="./tools/status-page.html">Faraday - Status Page</a></li>
+          <li><a class="footer-link" href="./tools/review-panel.html">Turing - Review Panel</a></li>
+          <li><a class="footer-link" href="./tools/feedback-360.html">Einstein - 360 Feedback</a></li>
+          <li><a class="footer-link" href="./tools/access-review.html">Darwin - Access Review</a></li>
+          <li><a class="footer-link" href="./tools/asset-confirmation.html">Maxwell - Asset Confirmation</a></li>
+          <li><a class="footer-link" href="./tools/translation-review.html">Lavoisier - Translation Review</a></li>
+          <li><a class="footer-link" href="./tools/meeting-commitments.html">Franklin - Commitments</a></li>
+          <li><a class="footer-link" href="./tools/event-page.html">Newton - Event Page</a></li>
+          <li><a class="footer-link" href="./tools/poll.html">Rousseau - Poll</a></li>
+          <li><a class="footer-link" href="./tools/live-session.html">Socrates - Live Session</a></li>
+          <li><a class="footer-link" href="./tools/intake.html">Curie - Intake</a></li>
+          <li><a class="footer-link" href="./tools/sealed-submission.html">Copernicus - Sealed Submission</a></li>
+          <li><a class="footer-link" href="./tools/delphi.html">Shakespeare - Delphi Panel</a></li>
+          <li><a class="footer-link" href="./tools/auction.html">Archimedes - Auction</a></li>
+          <li><a class="footer-link" href="./tools/matching.html">Euler - Matching</a></li>
+          <li><a class="footer-link" href="./tools/quiz.html">Galileo - Quiz</a></li>
+          <li><a class="footer-link" href="./tools/queue.html">Aristotle - Agenda Queue</a></li>
+          <li><a class="footer-link" href="./tools/greeting-card.html">Dickens - Group Card</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>&copy; 2026 Saga</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>AGPL-3.0</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>20 team tools</span>
+        </div>
+        <div class="footer-bottom-right">
+          <span>Self-hosted only</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>No external services</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -3,9 +3,15 @@
 <br>*Projects from 2026 onward are built with AI-assisted development; earlier projects are hand-crafted without AI.*
 <br>
 
-[Mythos (2027)](https://platohe.github.io/mythos/)
+[Saga (2027)](https://github.com/platohe/saga)
+<br>A suite of 19 team tools — approvals, signatures, status pages, reviews, polls, and more — delivered in one Docker image with no accounts, cloud, or tracking.
+<br><br><img src="images/saga.png?raw=true" /><br><br>
+
+
+[Mythos (2026)](https://platohe.github.io/mythos/)
 <br>A collection of professional-grade tools with no subscriptions, accounts, or cloud dependency. Every tool runs entirely in your browser, processes your files locally, and stores your data on your device.
 <br><br><img src="images/mythos.png?raw=true" /><br><br>
+
 
 [Visualization (2026)](https://platohe.github.io/visualization/)
 <br>An interactive data visualization studio featuring 40+ chart types, dataset imports, and embeddable widgets. Search and filter charts by data type and tags — all in your browser.

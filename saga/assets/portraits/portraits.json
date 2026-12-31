@@ -1,0 +1,137 @@
+{
+  "gutenberg": {
+    "name": "Gutenberg",
+    "file": "gutenberg.jpg",
+    "title": "File:Johannes Gutenberg.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJohannes_Gutenberg.jpg"
+  },
+  "faraday": {
+    "name": "Faraday",
+    "file": "faraday.jpg",
+    "title": "File:Michael Faraday sitting.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMichael_Faraday_sitting.jpg"
+  },
+  "turing": {
+    "name": "Turing",
+    "file": "turing.jpg",
+    "title": "File:Alan Turing.jpg",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlan_Turing.jpg"
+  },
+  "einstein": {
+    "name": "Einstein",
+    "file": "einstein.jpg",
+    "title": "File:Albert Einstein Head.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlbert_Einstein_Head.jpg"
+  },
+  "darwin": {
+    "name": "Darwin",
+    "file": "darwin.jpg",
+    "title": "File:Charles Darwin seated crop.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_seated_crop.jpg"
+  },
+  "maxwell": {
+    "name": "Maxwell",
+    "file": "maxwell.jpg",
+    "title": "File:James-clerk-maxwell3.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJames-clerk-maxwell3.jpg"
+  },
+  "lavoisier": {
+    "name": "Lavoisier",
+    "file": "lavoisier.jpg",
+    "title": "File:Antoine lavoisier.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAntoine_lavoisier.jpg"
+  },
+  "franklin": {
+    "name": "Franklin",
+    "file": "franklin.jpg",
+    "title": "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJoseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"
+  },
+  "newton": {
+    "name": "Newton",
+    "file": "newton.jpg",
+    "title": "File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGodfreyKneller-IsaacNewton-1689.jpg"
+  },
+  "rousseau": {
+    "name": "Rousseau",
+    "file": "rousseau.jpg",
+    "title": "File:Jean-Jacques Rousseau (painted portrait).jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJean-Jacques_Rousseau_(painted_portrait).jpg"
+  },
+  "socrates": {
+    "name": "Socrates",
+    "file": "socrates.jpg",
+    "title": "File:Socrates Louvre.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASocrates_Louvre.jpg"
+  },
+  "curie": {
+    "name": "Curie",
+    "file": "curie.jpg",
+    "title": "File:Marie Curie c. 1920s.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMarie_Curie_c._1920s.jpg"
+  },
+  "copernicus": {
+    "name": "Copernicus",
+    "file": "copernicus.jpg",
+    "title": "File:Nikolaus Kopernikus.jpg",
+    "license": "Public domain"
+  },
+  "galileo": {
+    "name": "Galileo",
+    "file": "galileo.jpg",
+    "title": "File:Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+    "license": "Public domain"
+  },
+  "aristotle": {
+    "name": "Aristotle",
+    "file": "aristotle.jpg",
+    "title": "File:Aristotle Altemps Inv8575.jpg",
+    "license": "Public domain"
+  },
+  "shakespeare": {
+    "name": "Shakespeare",
+    "file": "shakespeare.jpg",
+    "title": "File:William Shakespeare Chandos Portrait.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWilliam_Shakespeare_Chandos_Portrait.jpg"
+  },
+  "archimedes": {
+    "name": "Archimedes",
+    "file": "archimedes.jpg",
+    "title": "File:Domenico-Fetti Archimedes 1620.jpg",
+    "license": "Public domain"
+  },
+  "euler": {
+    "name": "Euler",
+    "file": "euler.jpg",
+    "title": "File:Leonhard Euler.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALeonhard_Euler.jpg"
+  },
+  "da-vinci": {
+    "name": "Da Vinci",
+    "file": "da-vinci.jpg",
+    "title": "File:Francesco Melzi - Portrait of Leonardo (colour correction).png",
+    "license": "Public domain"
+  },
+  "dickens": {
+    "name": "Dickens",
+    "file": "dickens.jpg",
+    "title": "File:Dickens Gurney head.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADickens_Gurney_head.jpg"
+  }
+}

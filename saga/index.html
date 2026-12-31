@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1226" />
+    <meta name="description" content="Saga - self-hostable team business tools. One Docker image, data never leaves your network." />
+    <title>Saga — Team tools you can self-host</title>
+    <script src="./assets/theme.js"></script>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/portal.css?v=9" />
+    <script src="./assets/tools-data.js?v=5" defer></script>
+    <script src="./assets/portal.js?v=11" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a class="brand-section" href="./index.html">
+          <span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+          <span class="brand-info">
+            <span class="brand-name">Saga</span>
+            <span class="brand-sub">Team Tools</span>
+          </span>
+        </a>
+        <nav class="header-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="./index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="./tools.html">Tools</a>
+          <a class="nav-link" href="./docs.html">Docs</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+            <span class="theme-icon theme-icon-dark" aria-hidden="true">&#9790;</span>
+            <span class="theme-icon theme-icon-light" aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="portal-main" id="main-content" role="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Saga &middot; 20 team tools &middot; self-hosted</p>
+            <h1 id="hero-title">A pantheon of <span class="hero-accent">giants</span>,<br />one saga</h1>
+            <p class="hero-desc">Every Saga tool does one team job: a host starts a session, the team joins with one link, and the data expires. One Docker image on your own network. No accounts, no cloud, no tracking.</p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="./tools.html">Browse tools <span aria-hidden="true">&rarr;</span></a>
+              <a class="btn-outline" href="./docs.html">Read the docs</a>
+            </div>
+            <p class="hero-trust">
+              <span>AGPL-3.0</span><span class="sep" aria-hidden="true">&middot;</span>
+              <span>Self-hosted</span><span class="sep" aria-hidden="true">&middot;</span>
+              <span>No external services</span><span class="sep" aria-hidden="true">&middot;</span>
+              <span>WCAG 2.2 AA</span>
+            </p>
+            <p class="hero-caption"><span class="dot" aria-hidden="true"></span><strong>20 team tools</strong><span aria-hidden="true">&middot;</span> approval, signatures, status pages, review panels, 360 feedback, access reviews, asset confirmation, translation review, meeting commitments, event pages, polls, live sessions, intake, sealed submissions, Delphi panels, auctions, matching, quizzes, agenda queues, group cards</p>
+          </div>
+          <div class="hero-visual" aria-labelledby="hero-timeline-title">
+            <p id="hero-timeline-title" class="hero-panel-title">Nineteen figures, one saga</p>
+            <div class="timeline-map timeline-map--hero" data-timeline data-timeline-variant="compact" role="group" aria-label="Timeline map of Saga figures and their tools"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="shell">
+        <section id="how" class="section" aria-labelledby="how-title">
+          <div class="section-header">
+            <span class="section-eyebrow">How it works</span>
+            <h2 id="how-title">One session, one link, one expiry date</h2>
+            <p class="section-subtitle">Every tool shares the same three steps. The host controls the session and its data.</p>
+          </div>
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num" aria-hidden="true">1</span>
+              <h3 class="step-title">Start a session</h3>
+              <p class="step-desc">Open a tool, add the items or question, and create the session. The host key stays on your device.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num" aria-hidden="true">2</span>
+              <h3 class="step-title">Share one link</h3>
+              <p class="step-desc">The team joins with a link or code. No account is needed. The host sees live status.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num" aria-hidden="true">3</span>
+              <h3 class="step-title">Let it expire</h3>
+              <p class="step-desc">Each session has a time limit. Sessions and files are deleted after it. Export first if you need a copy.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="featured" class="section" aria-labelledby="featured-title">
+          <div class="section-header">
+            <span class="section-eyebrow">Featured</span>
+            <h2 id="featured-title">Start with a common task</h2>
+            <p class="section-subtitle">Six tools that cover review, feedback, and group decisions.</p>
+          </div>
+          <div class="tool-grid">
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/da-vinci.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Review</span><span class="badge-cat">Approve</span></span>
+              </div>
+              <h3 class="card-title">Da Vinci - Approval Link</h3>
+              <p class="card-desc">One deliverable, one link, clear status. Upload a PDF or image, get an approve or change request with a timestamp and an audit trail.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./approval-link/">Launch</a>
+                <a class="btn-quiet" href="./tools/approval-link.html">About Approval Link</a>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/gutenberg.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Sign</span><span class="badge-cat">Anonymous</span></span>
+              </div>
+              <h3 class="card-title">Gutenberg - Letter Signing</h3>
+              <p class="card-desc">One letter, many signers. Share a link, collect signatures, and reveal signer names only when the threshold is met.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./letter-signing/">Launch</a>
+                <a class="btn-quiet" href="./tools/letter-signing.html">About Letter Signing</a>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/turing.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Review</span><span class="badge-cat">Panel</span></span>
+              </div>
+              <h3 class="card-title">Turing - Review Panel</h3>
+              <p class="card-desc">Volunteer reviewers score applications against weighted criteria. Blind review, conflict flags, balanced assignments, and a merged ranking with CSV, PDF, and JSON export.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./review-panel/">Launch</a>
+                <a class="btn-quiet" href="./tools/review-panel.html">About Review Panel</a>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/einstein.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Anonymous</span><span class="badge-cat">Collect</span></span>
+              </div>
+              <h3 class="card-title">Einstein - 360 Feedback</h3>
+              <p class="card-desc">One 360 review cycle with strong rater anonymity. Minimum group size, merged groups, randomized comments, and a report after close.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./feedback-360/">Launch</a>
+                <a class="btn-quiet" href="./tools/feedback-360.html">About 360 Feedback</a>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/rousseau.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Vote</span><span class="badge-cat">Live</span></span>
+              </div>
+              <h3 class="card-title">Rousseau - Poll</h3>
+              <p class="card-desc">One question, clear answer. Add options, share a link, and watch live vote counts. Single choice or multi choice, with JSON, CSV, and PDF export.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./poll/">Launch</a>
+                <a class="btn-quiet" href="./tools/poll.html">About Poll</a>
+              </div>
+            </article>
+            <article class="tool-card">
+              <div class="card-top">
+                <img class="card-portrait" src="./assets/portraits/newton.jpg" alt="" width="50" height="50" />
+                <span class="card-badges"><span class="badge-cat">Schedule</span><span class="badge-cat">RSVP</span></span>
+              </div>
+              <h3 class="card-title">Newton - Event Page</h3>
+              <p class="card-desc">One shared event with a link. Set the time and place, guests reply Going, Maybe, or Not going, and add the event to their calendar.</p>
+              <div class="card-footer">
+                <a class="btn-launch" href="./event-page/">Launch</a>
+                <a class="btn-quiet" href="./tools/event-page.html">About Event Page</a>
+              </div>
+            </article>
+          </div>
+          <div class="cta-band">
+            <div>
+              <h3 class="cta-title">See the full tool shelf</h3>
+              <p class="cta-desc">All 19 tools in one place, with search and category filters.</p>
+            </div>
+            <a class="btn-primary" href="./tools.html">All tools <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </section>
+
+        <section id="benefits" class="section" aria-labelledby="benefits-title">
+          <div class="section-header">
+            <span class="section-eyebrow">Why Saga</span>
+            <h2 id="benefits-title">Built for work that must stay inside your network.</h2>
+            <p class="section-subtitle">Self-host is the product. Each tool is small, focused, and built for one group task.</p>
+          </div>
+          <div class="benefit-grid">
+            <div class="benefit-card">
+              <div class="benefit-stat">1</div>
+              <span class="benefit-label">Docker image</span>
+              <h3 class="benefit-title">One image, one volume</h3>
+              <p class="benefit-desc">Every tool shares one server, one SQLite database, and one simple backup and restore path.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-stat">TTL</div>
+              <span class="benefit-label">On by default</span>
+              <h3 class="benefit-title">Privacy by expiry</h3>
+              <p class="benefit-desc">Each session has an expiry date. Sessions and their files are deleted after it. The host can export before then.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-stat">0</div>
+              <span class="benefit-label">Outbound calls</span>
+              <h3 class="benefit-title">No external services</h3>
+              <p class="benefit-desc">No CDN, no web fonts, no telemetry, no license phone-home. It works on an air-gapped network.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-stat">AA</div>
+              <span class="benefit-label">WCAG 2.2</span>
+              <h3 class="benefit-title">Accessible by default</h3>
+              <p class="benefit-desc">Every host and participant view is checked with axe-core for zero violations, with keyboard use and visible focus.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="run" class="section" aria-labelledby="run-title">
+          <div class="section-header">
+            <span class="section-eyebrow">Run it</span>
+            <h2 id="run-title">Start with one command</h2>
+            <p class="section-subtitle">Build or pull the image, mount one data volume, and set the public URL for share links.</p>
+          </div>
+          <pre class="code-block"><code>docker run -p 3000:3000 -v saga-data:/data -e BASE_URL=http://localhost:3000 saga</code></pre>
+          <p class="section-subtitle" style="margin-top:16px"><a href="./docs.html#install">Read the install and operations docs</a> for upgrade, backup, restore, security, and accessibility.</p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <span class="footer-brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1z" fill="currentColor"/></svg></span>
+            <p class="footer-brand-name">Saga</p>
+          </div>
+          <p class="footer-brand-tagline">Team tools that run on your own server. One Docker image, twenty tools, data deleted when the session expires.</p>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Pages</h2>
+          <ul>
+            <li><a class="footer-link" href="./index.html">Home</a></li>
+            <li><a class="footer-link" href="./tools.html">Tools</a></li>
+            <li><a class="footer-link" href="./docs.html">Docs</a></li>
+            <li><a class="footer-link" href="./docs.html#accessibility">Accessibility statement</a></li>
+            <li><a class="footer-link" href="./docs.html#security">Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Resources</h2>
+          <ul>
+            <li><a class="footer-link" href="./docs.html#install">Install</a></li>
+            <li><a class="footer-link" href="./docs.html#backup">Backup and restore</a></li>
+            <li><a class="footer-link" href="./docs.html#privacy">Data and privacy</a></li>
+            <li><a class="footer-link" href="./docs.html#license">License</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-col-title">Tools</h2>
+          <ul>
+          <li><a class="footer-link" href="./tools/approval-link.html">Da Vinci - Approval Link</a></li>
+          <li><a class="footer-link" href="./tools/letter-signing.html">Gutenberg - Letter Signing</a></li>
+          <li><a class="footer-link" href="./tools/status-page.html">Faraday - Status Page</a></li>
+          <li><a class="footer-link" href="./tools/review-panel.html">Turing - Review Panel</a></li>
+          <li><a class="footer-link" href="./tools/feedback-360.html">Einstein - 360 Feedback</a></li>
+          <li><a class="footer-link" href="./tools/access-review.html">Darwin - Access Review</a></li>
+          <li><a class="footer-link" href="./tools/asset-confirmation.html">Maxwell - Asset Confirmation</a></li>
+          <li><a class="footer-link" href="./tools/translation-review.html">Lavoisier - Translation Review</a></li>
+          <li><a class="footer-link" href="./tools/meeting-commitments.html">Franklin - Commitments</a></li>
+          <li><a class="footer-link" href="./tools/event-page.html">Newton - Event Page</a></li>
+          <li><a class="footer-link" href="./tools/poll.html">Rousseau - Poll</a></li>
+          <li><a class="footer-link" href="./tools/live-session.html">Socrates - Live Session</a></li>
+          <li><a class="footer-link" href="./tools/intake.html">Curie - Intake</a></li>
+          <li><a class="footer-link" href="./tools/sealed-submission.html">Copernicus - Sealed Submission</a></li>
+          <li><a class="footer-link" href="./tools/delphi.html">Shakespeare - Delphi Panel</a></li>
+          <li><a class="footer-link" href="./tools/auction.html">Archimedes - Auction</a></li>
+          <li><a class="footer-link" href="./tools/matching.html">Euler - Matching</a></li>
+          <li><a class="footer-link" href="./tools/quiz.html">Galileo - Quiz</a></li>
+          <li><a class="footer-link" href="./tools/queue.html">Aristotle - Agenda Queue</a></li>
+          <li><a class="footer-link" href="./tools/greeting-card.html">Dickens - Group Card</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span>&copy; 2026 Saga</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>AGPL-3.0</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>20 team tools</span>
+        </div>
+        <div class="footer-bottom-right">
+          <span>Self-hosted only</span>
+          <span class="footer-sep" aria-hidden="true">&middot;</span>
+          <span>No external services</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
