@@ -2,7 +2,7 @@ title: Plato He # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description:
   > # your text below (remove <br> elements if you don't need line breaks)
-    Decades of software engineering experience across the full spectrum — Assembly, FORTRAN, Pascal, C/C++, Java, Go, JavaScript/TypeScript, Python, and Rust; mission-critical systems, desktop, web, mobile, and cloud-native applications — now applied to building entirely with AI, where LLMs and agentic coding tools handle the heavy lifting and decades of judgment steer.
+    Decades of software engineering experience across the full spectrum — Assembly, FORTRAN, Pascal, C/C++, Java, Go, Rust, Swift, Python and JavaScript/TypeScript; mission-critical systems, desktop, web, mobile, and cloud-native applications — now applied to building entirely with AI, where LLMs and agentic coding tools handle the heavy lifting and decades of judgment steer.
     <br><br>
 
 theme: jekyll-theme-minimal
