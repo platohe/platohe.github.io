@@ -177,15 +177,15 @@ window.SAGA_TOOLS = [
     "path": "event-page"
   },
   {
-    "name": "Rousseau - Poll",
+    "name": "Watt - Poll",
     "description": "One question, clear answer. Add options, share a link, and watch live vote counts. Single choice or multi choice, with JSON, CSV, and PDF export.",
     "tags": [
       "Vote",
       "Live"
     ],
-    "figure": "Rousseau",
-    "born": 1712,
-    "died": 1778,
+    "figure": "Watt",
+    "born": 1736,
+    "died": 1819,
     "scienceRank": 7,
     "scienceFocus": true,
     "icons": "🗳️",
@@ -195,15 +195,15 @@ window.SAGA_TOOLS = [
     "engine": "vote"
   },
   {
-    "name": "Socrates - Live Session",
+    "name": "Euclid - Live Session",
     "description": "One live Q&A with polls. People ask questions and upvote the best ones. The host marks questions answered and starts live polls.",
     "tags": [
       "Vote",
       "Live"
     ],
-    "figure": "Socrates",
-    "born": -470,
-    "died": -399,
+    "figure": "Euclid",
+    "born": -300,
+    "died": -265,
     "scienceRank": 8,
     "scienceFocus": true,
     "icons": "💬",

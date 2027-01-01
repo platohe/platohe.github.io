@@ -1,6 +1,6 @@
 {
-  "name": "Rousseau - Poll",
-  "short_name": "Rousseau",
+  "name": "Watt - Poll",
+  "short_name": "Watt",
   "description": "one question with options and live vote counts. Part of the Saga suite.",
   "start_url": "./",
   "scope": "./",

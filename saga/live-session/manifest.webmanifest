@@ -1,6 +1,6 @@
 {
-  "name": "Socrates - Live Session",
-  "short_name": "Socrates",
+  "name": "Euclid - Live Session",
+  "short_name": "Euclid",
   "description": "questions, upvotes, and live polls for one event. Part of the Saga suite.",
   "start_url": "./",
   "scope": "./",

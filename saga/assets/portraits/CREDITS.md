@@ -13,8 +13,8 @@ Each file keeps its original license; check the source page before redistributio
 - `lavoisier.jpg` — Lavoisier: Antoine lavoisier.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AAntoine_lavoisier.jpg
 - `franklin.jpg` — Franklin: Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AJoseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg
 - `newton.jpg` — Newton: GodfreyKneller-IsaacNewton-1689.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AGodfreyKneller-IsaacNewton-1689.jpg
-- `rousseau.jpg` — Rousseau: Jean-Jacques Rousseau (painted portrait).jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AJean-Jacques_Rousseau_(painted_portrait).jpg
-- `socrates.jpg` — Socrates: Socrates Louvre.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3ASocrates_Louvre.jpg
+- `watt.jpg` — Watt: James Watt (1736–1819).jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AJames_Watt_(1736%E2%80%931819).jpg
+- `euclid.jpg` — Euclid: Jusepe de Ribera - Euclid - 2001.26 - J. Paul Getty Museum (cropped).jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AJusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum_(cropped).jpg
 - `curie.jpg` — Curie: Marie Curie c. 1920s.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AMarie_Curie_c._1920s.jpg
 - `copernicus.jpg` — Copernicus: Nikolaus Kopernikus.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3ANikolaus_Kopernikus.jpg
 - `shakespeare.jpg` — Shakespeare: William Shakespeare Chandos Portrait.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AWilliam_Shakespeare_Chandos_Portrait.jpg

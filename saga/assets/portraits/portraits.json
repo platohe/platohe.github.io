@@ -62,19 +62,19 @@
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File%3AGodfreyKneller-IsaacNewton-1689.jpg"
   },
-  "rousseau": {
-    "name": "Rousseau",
-    "file": "rousseau.jpg",
-    "title": "File:Jean-Jacques Rousseau (painted portrait).jpg",
+  "watt": {
+    "name": "Watt",
+    "file": "watt.jpg",
+    "title": "File:James Watt (1736–1819).jpg",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File%3AJean-Jacques_Rousseau_(painted_portrait).jpg"
+    "page": "https://commons.wikimedia.org/wiki/File%3AJames_Watt_(1736%E2%80%931819).jpg"
   },
-  "socrates": {
-    "name": "Socrates",
-    "file": "socrates.jpg",
-    "title": "File:Socrates Louvre.jpg",
+  "euclid": {
+    "name": "Euclid",
+    "file": "euclid.jpg",
+    "title": "File:Jusepe de Ribera - Euclid - 2001.26 - J. Paul Getty Museum (cropped).jpg",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File%3ASocrates_Louvre.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File%3AJusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum_(cropped).jpg"
   },
   "curie": {
     "name": "Curie",
