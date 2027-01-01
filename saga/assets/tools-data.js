@@ -225,8 +225,8 @@ window.SAGA_TOOLS = [
     "scienceFocus": true,
     "icons": "📥",
     "show": true,
-    "dir": "engines/collect",
-    "engine": "collect",
+    "dir": "engines/checklist",
+    "engine": "checklist",
     "path": "intake"
   },
   {
@@ -335,17 +335,17 @@ window.SAGA_TOOLS = [
     "path": "queue"
   },
   {
-    "name": "Dickens - Group Card",
+    "name": "Tesla - Group Card",
     "description": "One shared card for a goodbye, birthday, wedding, or any occasion. Every participant adds a message, and the host prints the finished card.",
     "tags": [
       "Collect",
       "Sign"
     ],
-    "figure": "Dickens",
-    "born": 1812,
-    "died": 1870,
+    "figure": "Tesla",
+    "born": 1856,
+    "died": 1943,
     "scienceRank": 20,
-    "scienceFocus": false,
+    "scienceFocus": true,
     "icons": "💌",
     "show": true,
     "dir": "card",

@@ -246,7 +246,7 @@
         tabindex: '0',
         'aria-pressed': 'false',
         'aria-label':
-          tool.figure + ', ' + tool.name + ', ' + yearText(tool.born) + ' to ' + yearText(tool.died)
+          tool.figure + ' ' + shortToolName(tool) + ', ' + tool.name + ', ' + yearText(tool.born) + ' to ' + yearText(tool.died)
       });
       g.style.setProperty('--tl-delay', 0.05 + index * 0.05 + 's');
 
@@ -275,6 +275,7 @@
       var label = svgEl('text', { class: 'tl-label', x: p.x, y: p.y + labelDy, 'text-anchor': 'middle' });
       label.textContent = tool.figure;
       g.appendChild(label);
+      g.appendChild(document.createTextNode(' '));
       var sub = svgEl('text', { class: 'tl-sublabel', x: p.x, y: p.y + subDy, 'text-anchor': 'middle' });
       sub.textContent = shortToolName(tool);
       g.appendChild(sub);

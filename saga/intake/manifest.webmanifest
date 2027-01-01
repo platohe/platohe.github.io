@@ -1,7 +1,7 @@
 {
-  "name": "Saga - Collect",
-  "short_name": "Collect",
-  "description": "request lists and sealed submissions. Part of the Saga suite.",
+  "name": "Curie - Intake",
+  "short_name": "Curie",
+  "description": "one request list. Part of the Saga suite.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

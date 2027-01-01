@@ -127,11 +127,11 @@
     "title": "File:Francesco Melzi - Portrait of Leonardo (colour correction).png",
     "license": "Public domain"
   },
-  "dickens": {
-    "name": "Dickens",
-    "file": "dickens.jpg",
-    "title": "File:Dickens Gurney head.jpg",
+  "tesla": {
+    "name": "Tesla",
+    "file": "tesla.jpg",
+    "title": "File:Tesla circa 1890.jpeg",
     "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File%3ADickens_Gurney_head.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File%3ATesla_circa_1890.jpeg"
   }
 }

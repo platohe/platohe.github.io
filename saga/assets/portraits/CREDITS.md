@@ -22,4 +22,4 @@ Each file keeps its original license; check the source page before redistributio
 - `euler.jpg` — Euler: Leonhard Euler.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3ALeonhard_Euler.jpg
 - `galileo.jpg` — Galileo: Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AJustus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg
 - `aristotle.jpg` — Aristotle: Aristotle Altemps Inv8575.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3AAristotle_Altemps_Inv8575.jpg
-- `dickens.jpg` — Dickens: Dickens Gurney head.jpg (Public domain) — https://commons.wikimedia.org/wiki/File%3ADickens_Gurney_head.jpg
+- `tesla.jpg` — Tesla: Tesla circa 1890.jpeg (Public domain) — https://commons.wikimedia.org/wiki/File%3ATesla_circa_1890.jpeg

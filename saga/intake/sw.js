@@ -1,5 +1,5 @@
 /* Saga service worker: caches only the app shell. API responses are never cached. */
-const CACHE = 'saga-collect-v1';
+const CACHE = 'saga-checklist-v1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
